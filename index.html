@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تنويه بخصوص البصمات</title>
+
+<!-- خط Cairo -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: #eeeeee;
+    margin: 0;
+    padding: 25px 10px;
+    direction: rtl;
+  }
+
+  /* زر الطباعة */
+  .btn {
+    display: inline-block;
+    background: #d8a74a;
+    color: #000;
+    padding: 12px 28px;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0 auto 20px auto;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+    display: block;
+  }
+
+  .btn:hover {
+    background: #b98a34;
+  }
+
+  @media print {
+    .btn {
+      display: none;
+    }
+  }
+
+  .container {
+    max-width: 780px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 40px 45px;
+    box-shadow: 0px 6px 25px rgba(0,0,0,0.18);
+    line-height: 2.0;
+    font-size: 22px;
+  }
+
+  .title {
+    background: linear-gradient(to left, #000, #4a4a4a);
+    color: #f7d488;
+    text-align: center;
+    padding: 22px;
+    border-radius: 12px;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 35px;
+  }
+
+  .gold-box {
+    background: #fff8e6;
+    border-right: 8px solid #d8a74a;
+    padding: 25px 28px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-size: 21px;
+    font-weight: 600;
+  }
+
+  .footer {
+    margin-top: 35px;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: left;
+    color: #000;
+  }
+
+  .brand {
+    margin-top: 8px;
+    color: #666;
+    font-size: 20px;
+    font-weight: 700;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- زر الطباعة -->
+<button class="btn" onclick="window.print()">🖨️ طباعة التعميم</button>
+
+<div class="container">
+
+  <div class="title">تنويه هام بخصوص البصمات</div>
+
+  <p><strong>السادة / مشرفي الفروع  
+  المحترمين ،،،</strong></p>
+
+  <p>بعد التحية ،،،</p>
+
+  <div class="gold-box">
+    نفيدكم بأنه تم <strong>إتاحة الاطلاع على بصمات الموظفين</strong> عبر <strong>تطبيق Bio time</strong>، 
+    وذلك لتسهيل متابعة حضور وانصراف الموظفين بشكل مباشر وسريع.
+  </div>
+
+  <div class="gold-box">
+    كما نود التنويه إلى <strong>عدم التواصل مع قسم الرقابة بخصوص بصمات الموظفين</strong>، 
+    حيث أصبح الاطلاع عليها متاحًا لكم بالكامل عبر التطبيق.
+  </div>
+
+  <div class="footer">
+    جزيل الشكر
+    <div class="brand">الإدارة العامة – الماجد للعود</div>
+  </div>
+
+</div>
+
+</body>
+</html>
